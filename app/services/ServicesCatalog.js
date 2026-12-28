@@ -9,7 +9,7 @@ export const services = {
       price: 4500,
       duration: "45 min",
       description: "Gentle cuticle care, shaping, and chip-resistant gel polish.",
-      image: "/Images/set%20nails.jfif",
+      image: "/Images/set-nails.jpg",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -25,7 +25,7 @@ export const services = {
       price: 6500,
       duration: "50 min",
       description: "Warm soak, exfoliation, heel smoothing, and classic or gel polish.",
-      image: "/Images/nailset.jfif",
+      image: "/Images/nailset.jpg",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -33,7 +33,7 @@ export const services = {
       price: 5000,
       duration: "20 min",
       description: "A custom design detail to add a little extra personality to your set.",
-      image: "/Images/naills.jfif",
+      image: "/Images/naills.jpg",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -41,7 +41,7 @@ export const services = {
       price: 5500,
       duration: "30 min",
       description: "Gentle gel removal, nail shaping, and nourishing cuticle care.",
-      image: "/Images/biab.jfif",
+      image: "/Images/biab.jpg",
       imageAlt: "Pink and red nail art",
     },
   ],

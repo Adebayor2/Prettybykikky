@@ -103,7 +103,7 @@ export default function Footer() {
             ))}
           </ul>
           <p className="mt-3 text-xs leading-5 text-text/60">
-            Social profile links can be updated when your pages are ready.
+            Social profile links.
           </p>
         </div>
       </div>
