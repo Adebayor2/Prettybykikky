@@ -10,7 +10,7 @@ export default function Home() {
       <AosInit />
       <section className="relative isolate overflow-hidden py-16">
         <Image
-          src="/background image.jpg"
+          src="/Images/background%20image.jpg"
           fill
           alt=""
           aria-hidden="true"
@@ -51,7 +51,7 @@ export default function Home() {
             data-aos-delay="150"
           >
             <Image
-              src="/model%20nails.jpg"
+              src="/Images/model%20nails.jpg"
               alt="Nail and beauty styling"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -77,7 +77,7 @@ export default function Home() {
             >
               <div className="relative aspect-[2/1] overflow-hidden rounded-xl">
                 <Image
-                  src="/nails.jpg"
+                  src="/Images/nails.jpg"
                   alt="Pink and red nail art"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -105,7 +105,7 @@ export default function Home() {
             >
               <div className="relative aspect-[2/1] overflow-hidden rounded-xl">
                 <Image
-                  src="/hair.jpg"
+                  src="/Images/hair.jpg"
                   alt="Long, glossy black hair styled in waves"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"

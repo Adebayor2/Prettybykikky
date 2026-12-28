@@ -20,7 +20,7 @@ export default function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
         <Link href="/" className="shrink-0" aria-label="PrettyBykikky home">
           <Image
-            src="/prettybykikky.png"
+            src="/Images/prettybykikky.png"
             alt="PrettyBykikky"
             width={512}
             height={512}

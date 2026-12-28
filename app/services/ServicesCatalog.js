@@ -9,7 +9,7 @@ export const services = {
       price: 4500,
       duration: "45 min",
       description: "Gentle cuticle care, shaping, and chip-resistant gel polish.",
-      image: "/set nails.jfif",
+      image: "/Images/set%20nails.jfif",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -17,7 +17,7 @@ export const services = {
       price: 6000,
       duration: "60 min",
       description: "Structured strengthening overlay on natural nails with sheer or solid finish.",
-      image: "/images/press on nails.jpeg",
+      image: "/Images/Press%20on%20nails.jpeg",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -25,7 +25,7 @@ export const services = {
       price: 6500,
       duration: "50 min",
       description: "Warm soak, exfoliation, heel smoothing, and classic or gel polish.",
-      image: "/nailset.jfif",
+      image: "/Images/nailset.jfif",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -33,7 +33,7 @@ export const services = {
       price: 5000,
       duration: "20 min",
       description: "A custom design detail to add a little extra personality to your set.",
-      image: "/naills.jfif",
+      image: "/Images/naills.jfif",
       imageAlt: "Pink and red nail art",
     },
     {
@@ -41,7 +41,7 @@ export const services = {
       price: 5500,
       duration: "30 min",
       description: "Gentle gel removal, nail shaping, and nourishing cuticle care.",
-      image: "/biab.jfif",
+      image: "/Images/biab.jfif",
       imageAlt: "Pink and red nail art",
     },
   ],
@@ -51,7 +51,7 @@ export const services = {
       price: 65,
       duration: "60 min",
       description: "A tailored haircut finished with a smooth, polished blowout.",
-      image: "/hair.jpg",
+      image: "/Images/hair.jpg",
       imageAlt: "Long, glossy black hair styled in waves",
     },
     {
@@ -59,7 +59,7 @@ export const services = {
       price: 85,
       duration: "90 min",
       description: "Dimensional color and a shine-enhancing gloss tailored to your style.",
-      image: "/hair.jpg",
+      image: "/Images/hair.jpg",
       imageAlt: "Long, glossy black hair styled in waves",
     },
     {
@@ -67,7 +67,7 @@ export const services = {
       price: 70,
       duration: "75 min",
       description: "A smooth, sleek finish with body and shine.",
-      image: "/hair.jpg",
+      image: "/Images/hair.jpg",
       imageAlt: "Long, glossy black hair styled in waves",
     },
     {
@@ -75,7 +75,7 @@ export const services = {
       price: 55,
       duration: "60 min",
       description: "Defined, bouncy curls styled to complement your look.",
-      image: "/hair.jpg",
+      image: "/Images/hair.jpg",
       imageAlt: "Long, glossy black hair styled in waves",
     },
     {
@@ -83,7 +83,7 @@ export const services = {
       price: 45,
       duration: "45 min",
       description: "A restorative conditioning treatment for soft, healthy-looking hair.",
-      image: "/hair.jpg",
+      image: "/Images/hair.jpg",
       imageAlt: "Long, glossy black hair styled in waves",
     },
   ],

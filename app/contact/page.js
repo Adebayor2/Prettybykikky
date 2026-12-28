@@ -21,7 +21,7 @@ export default function ContactPage() {
 
       <section className="relative isolate overflow-hidden px-5 py-14 sm:py-20">
         <Image
-          src="/hair.jpg"
+          src="/Images/hair.jpg"
           alt=""
           aria-hidden="true"
           fill

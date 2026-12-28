@@ -21,7 +21,7 @@ export default function Footer() {
         <div>
           <Link href="/" aria-label="PrettyBykikky home">
             <Image
-              src="/prettybykikky.png"
+              src="/Images/prettybykikky.png"
               alt="PrettyBykikky"
               width={512}
               height={512}
